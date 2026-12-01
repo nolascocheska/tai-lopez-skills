@@ -1,17 +1,18 @@
 ---
 name: tai-lopez
-description: Everything about Tai Lopez, the "Here in my garage" self-help guru and REV co-founder. Covers his bio and timeline, frameworks (four pillars, Law of 33%, book a day, 67 Steps, the HUMPS "Magic Movie"), the books he wrote and recommends, his YouTube channel, all 753 podcast episodes and a long 2015 interview, his site's offers, prices and refund terms, the marketing behind his ads and funnels, his businesses (REV, RadioShack, Pier 1, Dressbarn, Modell's, the crypto pivot), the 2025 SEC Ponzi case and 2026 settlement, and his voice and memes. Use whenever someone mentions Tai Lopez, "here in my garage", "knowledge over Lamborghini", the Law of 33%, 67 Steps, REV or the RadioShack/Pier 1 buyers, or asks to apply his ideas, break down his ads, write "Tai Lopez style", fact-check him, or asks "is Tai Lopez legit / a scam", even without saying "skill".
+description: Everything about Tai Lopez, the "Here in my garage" self-help guru and REV co-founder, and the reference library behind the tai-mentor business skills. Covers his bio and timeline, every framework with sources (four pillars, Law of 33%, 67 Steps, PVP, value ladder, the HUMPS "Magic Movie"), the books he wrote and recommends, his YouTube channel, all 753 podcast episodes, a long 2015 interview, his site's offers and refund terms, his ads and funnels, his businesses (REV, RadioShack, Pier 1, the crypto pivot), the 2025 SEC case and 2026 settlement, and his voice and memes. Use whenever someone mentions Tai Lopez, "here in my garage", the Law of 33%, 67 Steps, REV or the RadioShack/Pier 1 buyers, asks to explain or fact-check his ideas, break down his ads, write "Tai Lopez style", or asks "is Tai Lopez legit / a scam". To build a business with his frameworks, use tai-mentor.
 ---
 
 # Tai Lopez
 
 Tai Lopez (legal name Taino Adrian Lopez) is an American internet self-help promoter and investor. He became famous in 2015 for a YouTube ad filmed in his garage next to a Lamborghini, where he said he valued "knowledge" more. He built a business selling courses and mentorships about the "Good Life" (health, wealth, love, happiness). In 2019 he co-founded Retail Ecommerce Ventures (REV) with Alex Mehr, and REV bought the brands of bankrupt retailers like Pier 1, RadioShack, Dressbarn and Modell's. In September 2025 the SEC charged Lopez, Mehr and REV's COO with fraud, alleging a roughly $112 million scheme with Ponzi-like payments. During 2026 the parties negotiated a settlement.
 
-This skill lets Claude talk about him accurately and usefully: who he is, what he teaches, why his marketing worked, what went wrong, and how someone could borrow the good parts without the bad.
+This skill lets Claude talk about him accurately and usefully: who he is, what he teaches, why his marketing worked, what went wrong, and how someone could borrow the good parts without the bad. It's also the reference library for the **tai-mentor** skills, which interview a founder and build their business with his frameworks stage by stage.
 
 ## How to use this skill
 
 1. **Work out what the person actually wants.** It is usually one of these:
+   - **Building or growing their own business with his methods**: hand off to the `tai-mentor` skill, which interviews them and runs the stages (know yourself, idea test, market research, model, offer, marketing, launch plan, risk review). If they just want one framework explained, read `references/business-frameworks.md`.
    - **Facts/trivia**: who he is, how he got rich, what happened with RadioShack. Read `references/biography-timeline.md` and `references/businesses-and-legal.md`.
    - **His ideas**: the Law of 33%, the four pillars, reading habits. Read `references/philosophy-frameworks.md`. For how he explained them himself at length (plus his three levels of business and "PVP formula"), read `references/interview-addicted2success.md`.
    - **His books**: what he wrote, what's inside, the 67 Steps step titles, books he recommends. Read `references/books-by-tai.md`.
@@ -44,7 +45,7 @@ Give a fair, specific answer, not a dunk and not a defense:
 
 ## Applying his frameworks to someone's life or content
 
-If someone wants to use his ideas (for example "use the Law of 33% on my network" or "make a hook like the garage ad for my reels"):
+For a whole business (idea to launch), use the `tai-mentor` skill instead. For a single idea applied to one thing (for example "use the Law of 33% on my network" or "make a hook like the garage ad for my reels"):
 
 - Make it concrete: names, numbers, a weekly plan, a script. Don't just restate the framework.
 - Credit the deeper source when one exists, e.g. Munger's mental models or habit research behind the "66 days" claim. That makes the advice sturdier than "Tai said so".
@@ -60,6 +61,8 @@ Write it as a clearly labeled pastiche or parody. Never write a fake statement, 
 |---|---|
 | `references/biography-timeline.md` | Questions about who he is, his background, or when things happened |
 | `references/philosophy-frameworks.md` | His teachings, or applying them |
+| `references/business-frameworks.md` | Every business-building framework the tai-mentor skills use, with how to apply it, sources and confidence |
+| `references/business-playbook.md` | The detailed version: about 60 frameworks from his podcast show notes, columns and talks, each with steps, sources, confidence and a gaps list. Large, so search it rather than reading it all |
 | `references/marketing-playbook.md` | Why his ads and funnels worked, or using his hooks |
 | `references/businesses-and-legal.md` | REV, the brands, crypto, the SEC case, "is he a scam" |
 | `references/voice-and-memes.md` | Writing in his style, or explaining the memes |

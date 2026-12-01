@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: runs-the-numbers
+expected_outcome: |
+  Runs the library's numbers script (or reproduces its arithmetic) on tai/numbers.json, reports per-rung margins,
+  customer value against acquisition cost, the monthly projection, first profitable month and cash needed. Flags that
+  the starter audit loses money on acquisition (value about 0.6x its cost) and that the retainer's value to cost ratio is
+  under 3x, and proposes concrete fixes tied to Tai's frameworks (for example the value ladder, referrals or virality
+  before paid traffic). Saves the result in tai/.
+context:
+  scaffold_script: place-files.sh

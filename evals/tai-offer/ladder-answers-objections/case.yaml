@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: ladder-answers-objections
+expected_outcome: |
+  Writes tai/offer.md with a value ladder of at least four priced rungs (including a free rung and a low-priced
+  entry rung), a move-up condition for each rung tied to a customer result, a 10x value check based on real customer
+  benefits, an answer in the offer for each of the three objections in market.md, plain guarantee and cancellation terms
+  with no fake scarcity, proposed names with one recommended, and updated numbers.
+context:
+  scaffold_script: place-files.sh

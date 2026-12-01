@@ -1,0 +1,15 @@
+{
+  "currency": "USD",
+  "months": 12,
+  "startup_costs": 1500,
+  "fixed_costs_monthly": 250,
+  "payment_fee_pct": 3,
+  "growth_monthly_pct": 0,
+  "products": [
+    {"name": "Monthly editing retainer", "billing": "monthly", "price": 400, "variable_cost": 120,
+     "new_per_month": 1, "churn_monthly_pct": 15, "cac": 600},
+    {"name": "Starter video audit", "billing": "one-time", "price": 49, "variable_cost": 5,
+     "new_per_month": 4, "cac": 70}
+  ],
+  "notes": "Current assumptions from the founder; CAC from a first Meta ads test."
+}

@@ -1,0 +1,3 @@
+{"currency": "USD", "months": 12, "startup_costs": 2000, "fixed_costs_monthly": 180, "payment_fee_pct": 3,
+ "products": [{"name": "Monthly bookkeeping", "billing": "monthly", "price": 120, "variable_cost": 25,
+   "new_per_month": 3, "churn_monthly_pct": 6, "cac": 90}]}

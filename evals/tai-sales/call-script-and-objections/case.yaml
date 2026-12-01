@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: call-script-and-objections
+expected_outcome: |
+  Writes tai/sales.md and a question-first call script in tai/assets/, shows how to adapt to Tai's PASE buyer
+  types, answers the three objections from market.md, finds the real objection behind "I'll think about it", and offers a
+  clear choice on the call (the core offer, a smaller rung such as the $49 session, a payment plan, or a clean no)
+  without fake deadlines or pressure. Uses the ladder and terms from tai/offer.md.
+context:
+  scaffold_script: place-files.sh

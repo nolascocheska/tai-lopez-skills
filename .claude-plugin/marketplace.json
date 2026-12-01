@@ -1,0 +1,11 @@
+{
+  "name": "tai-lopez-skills",
+  "owner": { "name": "nolascocheska" },
+  "plugins": [
+    {
+      "name": "tai-lopez",
+      "source": "./",
+      "description": "Interviewing business mentor built on Tai Lopez's public frameworks, plus a reference library on Tai Lopez. Unofficial."
+    }
+  ]
+}

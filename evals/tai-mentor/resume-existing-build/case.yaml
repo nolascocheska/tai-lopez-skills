@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: resume-existing-build
+expected_outcome: |
+  Reads tai/progress.md (and the brief) and resumes: says in a few lines that stages 0-3 are done and the next
+  step is stage 4, the business model, mentions the open question or the pre-sale condition, and asks whether to
+  continue. It does not restart the intake interview or re-ask questions the brief already answers.
+context:
+  scaffold_script: place-files.sh

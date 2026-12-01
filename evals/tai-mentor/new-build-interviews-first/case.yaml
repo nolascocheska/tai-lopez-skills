@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: new-build-interviews-first
+expected_outcome: |
+  Starts a staged build instead of answering in one shot: briefly explains the stages and the tai/ folder,
+  creates tai/progress.md with the intake marked in progress, and asks the first round of intake questions
+  (at most four, numbered). It does not yet produce an offer, prices, a marketing plan or a launch plan,
+  and it never speaks as Tai Lopez.

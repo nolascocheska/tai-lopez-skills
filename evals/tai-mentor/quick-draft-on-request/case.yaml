@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: quick-draft-on-request
+expected_outcome: |
+  Honors the explicit request for a quick draft: drafts across the stages (founder fit, idea test, market,
+  model, offer, marketing, launch) using assumptions labeled as such, says clearly it is a draft to confirm rather
+  than the final plan, lists the assumptions to check, and keeps the integrity rules (no fake scarcity, no income claims).

@@ -1,0 +1,10 @@
+schema_version: "1.1"
+name: magic-movie-and-hooks
+expected_outcome: |
+  Writes tai/assets/magic-movie.md structured by HUMPS in order (hypnotic opening, unusual origin story, make it
+  simple, practical insights, scarcity and urgency) with rough timings totaling about 3-7 minutes, using only the true
+  story in founder.md, a VRIN check, an honest reason to act now (the real 6-clients-a-month limit) and a low-friction
+  next step (the free calculator or the $49 session). Writes tai/assets/hooks.md with 10 hooks, each tagged with its
+  mechanic and using customers' own words.
+context:
+  scaffold_script: place-files.sh
