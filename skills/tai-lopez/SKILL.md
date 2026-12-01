@@ -1,6 +1,9 @@
 ---
 name: tai-lopez
 description: Everything about Tai Lopez, the "Here in my garage" self-help guru and REV co-founder, and the reference library behind the tai-mentor business skills. Covers his bio and timeline, every framework with sources (four pillars, Law of 33%, 67 Steps, PVP, value ladder, the HUMPS "Magic Movie"), the books he wrote and recommends, his YouTube channel, all 753 podcast episodes, a long 2015 interview, his site's offers and refund terms, his ads and funnels, his businesses (REV, RadioShack, Pier 1, the crypto pivot), the 2025 SEC case and 2026 settlement, and his voice and memes. Use whenever someone mentions Tai Lopez, "here in my garage", the Law of 33%, 67 Steps, REV or the RadioShack/Pier 1 buyers, asks to explain or fact-check his ideas, break down his ads, write "Tai Lopez style", or asks "is Tai Lopez legit / a scam". To build a business with his frameworks, use tai-mentor.
+license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Tai Lopez
@@ -12,7 +15,7 @@ This skill lets Claude talk about him accurately and usefully: who he is, what h
 ## How to use this skill
 
 1. **Work out what the person actually wants.** It is usually one of these:
-   - **Building or growing their own business with his methods**: hand off to the `tai-mentor` skill, which interviews them and runs the stages (know yourself, idea test, market research, model, offer, marketing, launch plan, risk review). If they just want one framework explained, read `references/business-frameworks.md`.
+   - **Building or growing their own business with his methods**: hand off to the `tai-mentor` skill, which interviews them and runs the stages (know yourself, idea test, market research, model, offer, marketing, sales, launch plan, risk review). If they just want one framework explained, read `references/business-frameworks.md`.
    - **Facts/trivia**: who he is, how he got rich, what happened with RadioShack. Read `references/biography-timeline.md` and `references/businesses-and-legal.md`.
    - **His ideas**: the Law of 33%, the four pillars, reading habits. Read `references/philosophy-frameworks.md`. For how he explained them himself at length (plus his three levels of business and "PVP formula"), read `references/interview-addicted2success.md`.
    - **His books**: what he wrote, what's inside, the 67 Steps step titles, books he recommends. Read `references/books-by-tai.md`.
@@ -72,3 +75,7 @@ Write it as a clearly labeled pastiche or parody. Never write a fake statement, 
 | `references/interview-addicted2success.md` | His long-form 2015 interview: early 67 Steps logic, three levels of business, the PVP formula, reading schedule, money views, his self-told backstory, and the end-of-interview value ladder |
 | `references/podcast-episodes.tsv` | All 753 podcast episodes (date, number, length, title). Grep it, don't load it whole |
 | `references/sources.md` | Citing sources, or judging which claims are solid |
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

@@ -10,6 +10,8 @@ description: >-
   video script", "hooks", "content plan", "outreach messages", or stage 6 of
   tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Marketing (stage 6)
@@ -175,3 +177,7 @@ Show the positioning line, the three virality plays, the first 30 seconds of the
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/marketing-playbook.md` (the garage ad, HUMPS, VRIN, the funnel, borrowable mechanics, what backfired), `references/official-site.md` (the Magic Movie post), `references/books-by-tai.md` (*The 3 Trends*), `references/business-frameworks.md`.
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

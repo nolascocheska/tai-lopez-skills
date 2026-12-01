@@ -10,6 +10,8 @@ description: >-
   do I close", "objection handling", "sales calls", "turn DMs into clients", or
   stage 7 of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Sales (stage 7)
@@ -155,3 +157,7 @@ Show the motion per rung, the opening 60 seconds of the call script, the two har
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/business-playbook.md` (section 6: PASE, closing, call basics, sales teams, networking; section 4.7: down-sells and payment plans), `references/business-frameworks.md`.
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

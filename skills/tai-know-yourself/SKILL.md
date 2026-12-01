@@ -8,6 +8,8 @@ description: >-
   business fits me", "what are my strengths", "apply the Law of 33% to me",
   "find me mentors", or stage 1 of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Know yourself (stage 1)
@@ -187,3 +189,7 @@ Done when the person approves. Then `tai-mentor` moves to `tai-idea-test`.
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/interview-addicted2success.md` (know yourself, good life, rewards, Law of 33%, reading schedule) and `references/philosophy-frameworks.md`.
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

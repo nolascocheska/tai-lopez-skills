@@ -10,6 +10,8 @@ description: >-
   "how should I price this", "value ladder", "what should I include", or stage 5
   of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Offer and value ladder (stage 5)
@@ -182,3 +184,7 @@ Show the core promise, the ladder table, the value ratio, the guarantee and the 
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/interview-addicted2success.md` ($670-for-$67 pricing, the value ladder), `references/official-site.md` (his current ladder and terms), `references/marketing-playbook.md` (the funnel and what backfired), `references/business-frameworks.md`.
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

@@ -14,6 +14,8 @@ description: >-
   mentor", "turn my idea into a business", "where did we leave off" in a folder
   with tai/progress.md, or asks for any stage the Tai Lopez way.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Tai Lopez mentor
@@ -226,3 +228,7 @@ Show the one-page section in the chat and give the path to the full plan. Offer 
 ## Background on Tai Lopez
 
 For who he is, his frameworks with sources, his books, his marketing history and the legal record, use the library skill `tai-lopez`, if it's installed. Its `references/business-frameworks.md` lists every business framework this library uses, with sources. The stage skills don't need it to run.
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

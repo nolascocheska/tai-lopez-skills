@@ -8,6 +8,8 @@ description: >-
   idea good", "should I start this", "test my idea the Tai Lopez way", or stage
   2 of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Idea test (stage 2)
@@ -158,3 +160,7 @@ If they pivot, update `tai/brief.md` and run this stage again. When results come
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/philosophy-frameworks.md` (three levels, PVP), `references/marketing-playbook.md` (VRIN), `references/business-frameworks.md`.
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

@@ -8,6 +8,8 @@ description: >-
   tai/market.md. Use for "market research", "who is my customer", "who are my
   competitors", "is there demand", or stage 3 of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Market research (stage 3)
@@ -151,3 +153,7 @@ If the case against is serious, recommend going back to `tai-idea-test` before b
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/interview-addicted2success.md` (evolutionary psychology, disconfirming evidence, avoiding delusion), `references/philosophy-frameworks.md` (evolutionary psychology as a lens), `references/books-by-tai.md` (*The 3 Trends*).
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

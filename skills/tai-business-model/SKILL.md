@@ -9,6 +9,8 @@ description: >-
   tai/numbers.json. Use for "what business model", "do the numbers", "is this
   profitable", "unit economics", "break-even", or stage 4 of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Business model (stage 4)
@@ -157,3 +159,7 @@ Show the recommended model with its reason, the key numbers, any failing checks 
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/business-frameworks.md`, `references/philosophy-frameworks.md` (brands don't die, SMMA, low-to-high ticket), `references/interview-addicted2success.md` (money views), `references/businesses-and-legal.md` (REV).
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

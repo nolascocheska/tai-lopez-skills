@@ -8,6 +8,8 @@ description: >-
   tai/risk-review.md. Use for "is this ethical", "will this get me in trouble",
   "review my funnel", "risk check", or stage 9 of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Risk review (stage 9)
@@ -106,3 +108,7 @@ The stage is done when there are no open reds. Then `tai-mentor` compiles the pl
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/marketing-playbook.md` (what backfired), `references/businesses-and-legal.md` (the SEC case and REV), `references/official-site.md` (his current billing terms).
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).

@@ -2,6 +2,8 @@
 
 **An AI business mentor that interviews you and builds your idea into a complete business system, using Tai Lopez's frameworks.** It works in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and other agents that read Agent Skills.
 
+Created by [@nolascocheska](https://github.com/nolascocheska).
+
 > Unofficial. Not affiliated with, endorsed by or connected to Tai Lopez. The frameworks are summarized in our own words from his public talks, interviews, posts and course descriptions. Nothing here is legal, tax or investment advice.
 
 ## What it does
@@ -121,6 +123,10 @@ These are real, billed model runs.
 - Pirated course copies were deliberately not used.
 - His self-reported claims are labeled as his.
 - The 2025 SEC case is described as allegations, with the reported 2026 settlement status as of December 2026.
+
+## Credits
+
+Created and maintained by [@nolascocheska](https://github.com/nolascocheska). If you share, fork or adapt this library, please keep this credit and the copyright notice in `LICENSE`.
 
 ## License
 

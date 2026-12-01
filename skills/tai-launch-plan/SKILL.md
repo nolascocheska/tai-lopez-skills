@@ -8,6 +8,8 @@ description: >-
   "launch plan", "67-day plan", "what do I do every day", "accountability
   scorecard", or stage 8 of tai-mentor.
 license: MIT
+metadata:
+  author: nolascocheska
 ---
 
 # Launch plan (stage 8)
@@ -150,3 +152,7 @@ Then give the first micro-action for day 1.
 ## Sources
 
 Background and sources are in the `tai-lopez` library skill, if it's installed (this skill works without it). Its files: `references/interview-addicted2success.md` (scorecard, micro-actions, reading schedule, Law of 33%) and `references/philosophy-frameworks.md` (67 Steps and the 66-day claim).
+
+## Credits
+
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).
