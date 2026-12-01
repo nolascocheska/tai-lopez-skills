@@ -1,8 +1,10 @@
 # Tai Lopez Skills
 
-**An AI business mentor that interviews you and builds your idea into a complete business system, using Tai Lopez's frameworks.** It works in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and other agents that read Agent Skills.
+[![Made by @nolascocheska](https://img.shields.io/badge/made%20by-%40nolascocheska-ff5a5f?logo=github&logoColor=white)](https://github.com/nolascocheska)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+[![11 Agent Skills](https://img.shields.io/badge/Agent%20Skills-11-7b61ff)](skills)
 
-Created by [@nolascocheska](https://github.com/nolascocheska).
+**An AI business mentor that interviews you and builds your idea into a complete business system, using Tai Lopez's frameworks.** It works in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI, OpenCode and other agents that read Agent Skills.
 
 > Unofficial. Not affiliated with, endorsed by or connected to Tai Lopez. The frameworks are summarized in our own words from his public talks, interviews, posts and course descriptions. Nothing here is legal, tax or investment advice.
 
@@ -136,7 +138,11 @@ Want to fix it yourself? Pull requests are welcome. See [CONTRIBUTING.md](CONTRI
 
 ## Credits
 
-Created and maintained by [@nolascocheska](https://github.com/nolascocheska). If you share, fork or adapt this library, please keep this credit and the copyright notice in `LICENSE`. Contributors who report or fix problems are credited in the issue tracker and the repository's history.
+Made by **[@nolascocheska](https://github.com/nolascocheska)**.
+
+Thank you to everyone who reports a problem or sends a fix. You're credited in the issue tracker and the project history.
+
+If this library helps you build something, a ⭐ on GitHub is always appreciated. Sharing, forking or adapting it? Please keep this credit and the copyright notice in `LICENSE`.
 
 ## License
 

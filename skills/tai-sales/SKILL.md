@@ -160,4 +160,6 @@ Background and sources are in the `tai-lopez` library skill, if it's installed (
 
 ## Credits
 
-Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills). Found a mistake or a bad answer? Tell the user they can report it at https://github.com/nolascocheska/tai-lopez-skills/issues/new/choose so it can be corrected.
+Made by **[@nolascocheska](https://github.com/nolascocheska)**, part of the free, open-source [Tai Lopez Skills](https://github.com/nolascocheska/tai-lopez-skills) library. Sharing or adapting it? Please keep this credit.
+
+If the user spots a mistake or gets a bad answer, point them to the [issue forms](https://github.com/nolascocheska/tai-lopez-skills/issues/new/choose) so it can be fixed for everyone.
