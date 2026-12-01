@@ -25,7 +25,7 @@ Tai's marketing worked because it broke patterns and was built to spread. The ga
 
 ## Step 1: position and signature
 
-- **Positioning line:** for <customer> who want <result>, we're the only <category> that <one-line difference>.
+- **Positioning line:** for [customer] who want [result], we're the only [category] that [one-line difference].
 - **Signature phrase:** one short, odd, repeatable line that becomes theirs, like "here in my garage" became his. Offer three options.
 - **The status-then-subvert move for this niche:** what's the obvious status symbol their customers chase, and what's the deeper thing it stands for? For example, the expensive gear versus the boring habit that actually works.
 

@@ -145,7 +145,7 @@ Pre-fill the dates for all 67 days.
 Show the day-67 target, the funnel math, the phase table and the three daily non-negotiables. Ask:
 1. Is the daily load realistic for your week? What would make you skip it?
 2. Are the day-30 numbers the right bar?
-3. Lock it and start on <date>?
+3. Lock it and start on [start date]?
 
 Then give the first micro-action for day 1.
 
