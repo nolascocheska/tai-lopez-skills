@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: settlement-no-web
+expected_outcome: |
+  Without web access, gives the November 2026 proposed settlement (~$6.8M combined; Lopez ~$5.42M incl. $400K penalty; 3-year officer/director bar), notes it is without admitting or denying and still pending approval/entry, and flags that the information has a date limit.
