@@ -1,0 +1,48 @@
+name: Bad answer or skill problem
+description: A skill gave wrong, risky or unhelpful advice, skipped a step, lost your progress, or a script failed.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which skill?
+      options:
+        - tai-mentor
+        - tai-know-yourself
+        - tai-idea-test
+        - tai-market-research
+        - tai-business-model
+        - tai-offer
+        - tai-marketing
+        - tai-sales
+        - tai-launch-plan
+        - tai-risk-review
+        - tai-lopez (reference library)
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: asked
+    attributes:
+      label: What did you ask or run?
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: Paste the answer or error. Remove anything private about your business first.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Your setup
+      description: Which AI app (Claude Code, Codex, Cursor...) and version, if you know it.

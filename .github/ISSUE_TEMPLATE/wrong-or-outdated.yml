@@ -1,0 +1,36 @@
+name: Wrong or outdated information
+description: A wrong fact about Tai Lopez, a misattributed framework, an outdated status (e.g. the SEC case), or a broken source link.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep this library accurate. Please include a **source** (an interview, video, post, filing or news report) so the fix can be checked.
+  - type: input
+    id: where
+    attributes:
+      label: Where is the error?
+      description: The skill or file, e.g. skills/tai-lopez/references/business-frameworks.md, or "tai-offer's value ladder section".
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What does it say now?
+      description: Quote the wrong part.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      description: Where the correct information comes from.
+    validations:
+      required: true

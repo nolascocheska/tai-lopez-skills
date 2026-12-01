@@ -124,9 +124,19 @@ These are real, billed model runs.
 - His self-reported claims are labeled as his.
 - The 2025 SEC case is described as allegations, with the reported 2026 settlement status as of December 2026.
 
+## Found a mistake? Help fix it
+
+If a skill gets a fact wrong, gives risky or unhelpful advice, or breaks, please report it so it can be corrected for everyone. No coding needed: just fill in a short form.
+
+- [Report wrong or outdated information](https://github.com/nolascocheska/tai-lopez-skills/issues/new?template=wrong-or-outdated.yml)
+- [Report a bad answer or skill problem](https://github.com/nolascocheska/tai-lopez-skills/issues/new?template=skill-problem.yml)
+- [See open issues](https://github.com/nolascocheska/tai-lopez-skills/issues)
+
+Want to fix it yourself? Pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Credits
 
-Created and maintained by [@nolascocheska](https://github.com/nolascocheska). If you share, fork or adapt this library, please keep this credit and the copyright notice in `LICENSE`.
+Created and maintained by [@nolascocheska](https://github.com/nolascocheska). If you share, fork or adapt this library, please keep this credit and the copyright notice in `LICENSE`. Contributors who report or fix problems are credited in the issue tracker and the repository's history.
 
 ## License
 

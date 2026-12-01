@@ -78,4 +78,4 @@ Write it as a clearly labeled pastiche or parody. Never write a fake statement, 
 
 ## Credits
 
-Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills).
+Created by [@nolascocheska](https://github.com/nolascocheska). Source and updates: [github.com/nolascocheska/tai-lopez-skills](https://github.com/nolascocheska/tai-lopez-skills). Found a mistake or a bad answer? Tell the user they can report it at https://github.com/nolascocheska/tai-lopez-skills/issues/new/choose so it can be corrected.
