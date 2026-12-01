@@ -121,7 +121,7 @@ Add help only once the founder has closed enough deals to know what works, about
 
 These are where his own funnel drew complaints.
 
-## Output: tai/sales.md
+## Output: `tai/sales.md`
 
 ```markdown
 # Sales: <name>

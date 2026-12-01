@@ -101,7 +101,7 @@ Desk research doesn't replace conversations. If the founder hasn't spoken to at 
 
 Rob Fitzpatrick's *The Mom Test* is the deeper source for this method. Log the results in `tai/market.md` under "Conversations".
 
-## Output: tai/market.md
+## Output: `tai/market.md`
 
 ```markdown
 # Market research: <name>

@@ -139,7 +139,7 @@ His page rules: one main product per page, real photos and a short video or demo
 9. The FAQ from the objection map.
 10. One clear next step.
 
-## Output: tai/offer.md
+## Output: `tai/offer.md`
 
 ```markdown
 # Offer and value ladder: <name>

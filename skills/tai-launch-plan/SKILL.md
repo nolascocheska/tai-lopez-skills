@@ -97,7 +97,7 @@ Set these numbers now, before emotions get involved:
 - **Day 30:** continue if … (for example "at least 3 paying customers, or 20 qualified conversations"). Otherwise adjust: change the offer, the customer or the channel. Don't just try harder.
 - **Day 67:** scale if …, adjust if …, stop if ….
 
-## Output: tai/launch-plan.md
+## Output: `tai/launch-plan.md`
 
 ```markdown
 # 67-day launch plan: <name>
@@ -125,7 +125,7 @@ Start: <date> · End: <date> · Weekly hours: …
 - Day 67: …
 ```
 
-## Output: tai/scorecard.md
+## Output: `tai/scorecard.md`
 
 This is Tai's daily scorecard. Each morning or evening, rate health, wealth, love and happiness 1–10. A 10 means the most efficient progress possible that day, not perfection. Add the business numbers next to the scores.
 

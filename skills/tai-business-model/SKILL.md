@@ -115,7 +115,7 @@ This explains the trade-offs; it isn't personal financial advice.
 
 The path in three moves: **do it yourself** until it works, **write the steps down**, then **hire or partner** for the parts that aren't the founder's strengths (see the role plan in `founder.md`). Name the revenue level, or the weekly hours, at which each move happens.
 
-## Output: tai/model.md
+## Output: `tai/model.md`
 
 ```markdown
 # Business model: <name>

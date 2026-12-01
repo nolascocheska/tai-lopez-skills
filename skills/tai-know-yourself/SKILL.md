@@ -132,7 +132,7 @@ Quick match: weak at **selling**, give Carnegie or Cialdini. Weak at **running n
 
 Tai leans on Munger's list of biases and Kahneman. Write the three beliefs the founder holds about themselves or this idea that are most likely to be wrong. For each, give the cheapest way to test it this month. Examples: "I'm good at sales" (test: ten sales calls), "people will pay $X" (test: a pre-sale).
 
-## Output: tai/founder.md
+## Output: `tai/founder.md`
 
 ```markdown
 # Founder profile: <name or initials>

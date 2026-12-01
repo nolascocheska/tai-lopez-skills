@@ -136,7 +136,7 @@ List the first ten experiments.
 
 Use Cialdini's principles honestly: reciprocity (the free rung), commitment (small first steps), social proof (real results), authority (real credentials and books), liking (the story), unity (community), and scarcity only when true.
 
-## Output: tai/marketing.md
+## Output: `tai/marketing.md`
 
 ```markdown
 # Marketing: <name>

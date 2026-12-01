@@ -75,7 +75,7 @@ Rate every check:
 
 Every red or amber gets a specific fix written as the new wording or new setting, not "be careful". Example: change "Only 3 spots left!" to "I take 5 new clients a month so each gets my full attention; 2 spots are open for March."
 
-## Output: tai/risk-review.md
+## Output: `tai/risk-review.md`
 
 ```markdown
 # Risk review: <name>

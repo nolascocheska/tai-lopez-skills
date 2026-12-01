@@ -113,7 +113,7 @@ Good tests include:
 
 A test that can't fail isn't a test.
 
-## Output: tai/idea-test.md
+## Output: `tai/idea-test.md`
 
 ```markdown
 # Idea test: <working name>
